@@ -207,7 +207,36 @@ Generates production static assets in `client/dist/`.
 
 ## Screenshots
 
-- `[Placeholder: Homepage & Live Activity Feed]`
-- `[Placeholder: Auction Detail Page & Real-Time Bidding]`
-- `[Placeholder: Seller Dashboard & Create Auction]`
-- `[Placeholder: Admin Dashboard]`
+### Homepage & Live Marketplace
+Discover featured lots, real-time activity, and active auctions.
+
+![AuctoBid Homepage](docs/screenshots/homepage.png)
+
+### Browse Auctions
+Filter and sort active auctions with live pricing, product imagery, and countdown timers.
+
+![AuctoBid Marketplace](docs/screenshots/marketplace.png)
+
+### Auction Details & Bidding
+Inspect high-resolution product galleries, bid history, and place real-time bids.
+
+![AuctoBid Auction Details](docs/screenshots/auction-details.png)
+
+### Seller Dashboard & Create Auction
+Track listing statistics, live auction status, and publish new lots with multi-image Cloudinary uploads.
+
+![AuctoBid Seller Dashboard](docs/screenshots/seller-dashboard.png)
+
+![AuctoBid Create Auction](docs/screenshots/create-auction.png)
+
+### Buyer Watchlist
+Monitor saved lots, current highest bids, and auction status from the buyer dashboard.
+
+![AuctoBid Buyer Watchlist](docs/screenshots/buyer-watchlist.png)
+
+### Authentication & Mobile Responsive View
+JWT-secured login and responsive mobile layout (`390 × 844`).
+
+| Login | Mobile Homepage |
+| :---: | :---: |
+| ![AuctoBid Login](docs/screenshots/login.png) | ![AuctoBid Mobile Homepage](docs/screenshots/mobile-homepage.png) |
