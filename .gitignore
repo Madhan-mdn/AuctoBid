@@ -1,0 +1,27 @@
+# Frontend dependencies & builds
+node_modules/
+client/dist/
+dist/
+build/
+
+# Java / Maven builds
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Environment variables (NEVER commit secrets, DB passwords, or API keys)
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Debug & runtime logs
+npm-debug.log*
+*.log
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
