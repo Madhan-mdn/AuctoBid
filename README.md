@@ -199,9 +199,11 @@ Generates production static assets in `client/dist/`.
 
 ## Deployment Preparation
 
+For full step-by-step instructions (including dual deployment alongside an existing WinBid instance, `auctobid_db` SQL initialization, Railway, and Vercel), see [docs/deployment/DEPLOYMENT_GUIDE.md](docs/deployment/DEPLOYMENT_GUIDE.md).
+
 - **Backend (Railway / Docker):** Uses `server/Dockerfile` (multi-stage Maven + Eclipse Temurin 21 JRE) and `server/railway.json` (`/api/health` healthcheck). Set `SPRING_PROFILES_ACTIVE=production`, `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`, `JWT_SECRET` (required, 32+ chars), `CLIENT_URL` (your Vercel URL), and `CLOUDINARY_*`.
 - **Frontend (Vercel):** Uses `client/vercel.json` SPA rewrite. Set `VITE_API_URL=https://<your-backend-domain>/api`.
-- **Database:** Managed MySQL 8+ (Railway MySQL, PlanetScale/RDS/Aiven) with `winbid_db` migrated and `ddl-auto=validate`.
+- **Database:** Managed MySQL 8+ with `auctobid_db` initialized via `docs/deployment/database-setup.sql` and `ddl-auto=validate`.
 
 ---
 
